@@ -1,6 +1,6 @@
 **Week Quote prosjekt**
 
-Week Quote er en liten nettside for quotes. Jeg laget den som et ukesprosjekt for å lære hvordan en nettside (frontend) snakker med en server (backend).
+Week Quote prosjekt er en liten nettside for quotes. Jeg laget den som et ukesprosjekt for å lære hvordan en nettside (frontend) snakker med en server (backend).
 
 På siden kan du se **dagens quote**, få en **tilfeldig quote**, vise **alle quotes**, **finne** en quote med id, **legge til** en ny quote og **slette** en quote.
 
