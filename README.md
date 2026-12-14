@@ -1,4 +1,4 @@
-**Week Quote**
+**Week Quote prosjekt**
 
 Week Quote er en liten nettside for quotes. Jeg laget den som et ukesprosjekt for å lære hvordan en nettside (frontend) snakker med en server (backend).
 
