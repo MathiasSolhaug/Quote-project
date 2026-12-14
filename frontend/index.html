@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quote App</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Quote App</h1>
+        <p class="subtitle">Read, add and delete quotes!</p>
+
+        <div class="buttons">
+            <button onclick="getQuoteOfTheDay()">Quote of the day</button>
+            <button onclick="getRandomQuote()">Random quote</button>
+            <button onclick="getAllQuotes()">Show all quotes</button>
+        </div>
+
+        <div id="output"></div>
+
+        <h2>Find or delete a quote</h2>
+        <input type="number" id="idInput" placeholder="Quote id">
+        <button onclick="findQuote()">Find</button>
+        <button class="delete-btn" onclick="deleteQuote()">Delete</button>
+
+        <h2>Add a new quote</h2>
+        <input type="text" id="textInput" placeholder="Write the quote here">
+        <input type="text" id="authorInput" placeholder="Author">
+        <button onclick="addQuote()">Add quote</button>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

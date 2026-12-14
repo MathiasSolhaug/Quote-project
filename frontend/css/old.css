@@ -1,0 +1,60 @@
+* {
+    /*do not put height or width on this*/
+    margin: 0;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    background-color: rgb(30, 30, 30);
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%; 
+    
+}
+header{
+    width: 100%;
+    height: 100px;
+    background-color: rgb(46, 39, 39);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.site-container{
+    width: 100%;
+    max-width: 800px; /* or any preferred width */
+    margin: 0 auto; /* centers the container */
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.console__container{
+
+    margin: auto;
+    width: 100%;
+    height: 400px;
+    position: relative;
+    display: flex;
+    /*background-color: rgb(242, 66, 66);*/
+    
+}
+.console{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    margin:auto;
+    top: 50%;
+    bottom: 0;
+    left: 0;
+    background-color: rgb(109, 77, 77);
+}
+h1{
+    color: white;
+    text-align: center;
+    font-size: 40px;
+    display: inline-block;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    animation: fadeIn 2s ease-in-out;
+    
+}
